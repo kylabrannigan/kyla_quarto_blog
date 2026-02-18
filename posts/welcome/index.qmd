@@ -1,0 +1,8 @@
+---
+title: "Welcome To My Blog"
+author: "Kyla Brannigan"
+date: "2026-02-18"
+categories: [news]
+---
+
+This is the first post in a Quarto blog. Welcome! 
